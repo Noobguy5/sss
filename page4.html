@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Always Here 💗</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffd1dc, #ffb6c1);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+    }
+
+    .card {
+      background: white;
+      width: 100%;
+      max-width: 420px;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      animation: fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: #ff4d6d;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #444;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .gif {
+      width: 100%;
+      max-width: 240px;
+      border-radius: 15px;
+      margin: 15px auto;
+    }
+
+    button {
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h2>Hey ❤️</h2>
+
+    <p>
+      I know it hurts right now 🥺<br>
+      But I’m always here for you 💕<br>
+      Rest well, drink water,<br>
+      and let me handle the rest 😌
+    </p>
+
+    <!-- Optional comfort GIF -->
+    <img src="gif3.gif" alt="comfort gif" class="gif">
+
+    <button onclick="goBack()">← Back</button>
+  </div>
+
+  <script>
+    function goBack() {
+      window.location.href = "page3.html";
+    }
+  </script>
+</body>
+</html>
